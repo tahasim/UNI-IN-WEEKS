@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="1024" height="1024">
+  <rect width="200" height="200" fill="#192a88"></rect>
+  <g transform="translate(100 84) rotate(45) translate(-58 -58)">
+    <g fill="#faf8f3">
+      <rect x="0" y="0" width="20" height="20" rx="2.5"></rect>
+      <rect x="24" y="0" width="20" height="20" rx="2.5"></rect>
+      <rect x="48" y="0" width="20" height="20" rx="2.5"></rect>
+      <rect x="72" y="0" width="20" height="20" rx="2.5"></rect>
+      <rect x="96" y="0" width="20" height="20" rx="2.5"></rect>
+      <rect x="0" y="24" width="20" height="20" rx="2.5"></rect>
+      <rect x="24" y="24" width="20" height="20" rx="2.5"></rect>
+      <rect x="48" y="24" width="20" height="20" rx="2.5"></rect>
+      <rect x="72" y="24" width="20" height="20" rx="2.5"></rect>
+      <rect x="96" y="24" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="0" y="48" width="20" height="20" rx="2.5"></rect>
+      <rect x="24" y="48" width="20" height="20" rx="2.5"></rect>
+      <rect x="48" y="48" width="20" height="20" rx="2.5"></rect>
+      <rect x="72" y="48" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="96" y="48" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="0" y="72" width="20" height="20" rx="2.5"></rect>
+      <rect x="24" y="72" width="20" height="20" rx="2.5"></rect>
+      <rect x="48" y="72" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="72" y="72" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="96" y="72" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="0" y="96" width="20" height="20" rx="2.5"></rect>
+      <rect x="24" y="96" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="48" y="96" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="72" y="96" width="20" height="20" rx="2.5" opacity=".28"></rect>
+      <rect x="96" y="96" width="20" height="20" rx="2.5" opacity=".28"></rect>
+    </g>
+  </g>
+  <path d="M52 116 Q100 134 148 116 L148 132 Q100 152 52 132 Z" fill="#faf8f3"></path>
+  <path d="M148 124 Q162 132 164 154" stroke="#faf8f3" stroke-width="5" fill="none" stroke-linecap="round"></path>
+  <circle cx="164" cy="162" r="6" fill="#faf8f3"></circle>
+</svg>
